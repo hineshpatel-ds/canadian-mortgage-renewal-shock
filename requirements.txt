@@ -1,0 +1,6 @@
+pandas
+requests
+statsmodels
+plotly
+streamlit
+python-pptx
